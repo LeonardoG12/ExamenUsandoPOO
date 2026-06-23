@@ -1,0 +1,15 @@
+1~Es una lista de variables del mismo tipo que se encuentran en localidades contiguas de memoria y que comparten el mismo nombre~Arreglo~Estructura~Tabla
+2~Dependiendo de la distribución lógica (no física) de sus elementos, los arreglos pueden clasificarse en:~Unidimensional, bidimensional~Tablas (filas o columnas)~Información estructurada y no estructurada
+3~Un arreglo unidimensional se le conoce con el nombre de:~Vector~Matriz~Contador
+4~¿Cómo se declara un vector de tipo entero?~int vector []=new int[tamaño];~int vector [5]=new int [];~int vector[5]=new int [5];
+5~Los valores por defecto en java para los tipos de datos son:~0, null, false~1, " ", true~Ninguna de las opciones
+6~Este tipo de bloques de codigo se usan para llenar vectores de una manera mas facil:~while, for, do while~if, for, switch~while, if
+7~Así se le llama a un arreglo bidimensional~Matriz~Vector~Tabla
+8~Un vector siempre empieza en esta posición~0~1~2
+9~Es una característica de una matriz ~Se caracterizan por tener más de un subíndice~Se caracterizan por tener más de un tipo de dato~Se caracterizan por tener más de un nombre de variable
+10~¿Porqué es necesario utilizar new para declarar un arreglo?~Se considera a un array como un objeto con la capacidad de almacenar elementos.~Se considera a un array como una variable con la capacidad de almacenar elementos.~Se considera a un array como una clase con la capacidad de almacenar elementos.
+11~Es un ejemplo de un array llenado por codigo~int n={1,2,3,4}~for(int i =0; i<9;i++){n[12]=1}~Ninguna de las opciones
+12~¿Porqué se usan los arrays?~Para guardar distintos valores del mismo tipo pero en una sola variable lo podemos hacer con estos arrays~Para guardar distintos valores de diferente tipo pero en una sola variable lo podemos hacer con estos arrays~Para guardar distintas clases en una sola variable
+13~Es la sintaxis de un arreglo bidimensional~Tipo de dato nombre de variable[Tamaño][Tamaño];~int num [0];~String nota=new String(7);
+14~Se utiliza para conocer el tamaño de un array~array.length~array.tamaño~Ninguna de las opciones
+15~Si necesito que un arreglo guarde enteros y tenga 10 posiciones ¿Cómo se declararia el arreglo?~int n[]=new int [10];~int n[10];~int n[]=new int (10);

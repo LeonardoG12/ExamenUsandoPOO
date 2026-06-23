@@ -1,0 +1,6 @@
+211209005,Mario Alberto,Cazarez,Unidad 1: Entorno de desarrollo Netbeans,10/15
+211209015,Jairo,Herrera,Unidad 1: Entorno de desarrollo Netbeans,4/15
+201109006,Jordy Akexis,Cruz Martinez,Unidad 1: Entorno de desarrollo Netbeans,5/15
+211209033,Adolfo ,Sanchez,Unidad 1: Entorno de desarrollo Netbeans,7/15
+211209037,Esteven,Vazquez,Unidad 3: Herencia y polimorfismo,5/15
+90005,morenita ,fFlores,Unidad 1: Entorno de desarrollo Netbeans,4/15

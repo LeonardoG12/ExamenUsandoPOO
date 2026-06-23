@@ -1,0 +1,15 @@
+1~¿Clase File pertenece a?~Package java.io~File~Public
+2~ ¿Que significa new file?~Crea un fichero vacio~Crea un directorio~Borra el fichero directorio
+3~¿Qué es file reader?~Abre un fichero de texto e modo lectura~Abre un fichero de texto e modo escritura~Pertenece al package
+4~ ¿Qué es file writer?~ Abre un fichero de texto en modo escritura~ Abre un fichero de texto en modo lectura~Ninguna de las opciones
+5~¿Para qué se usa un File input strem?~Abre un fichero un fichero en modo binario~Cierra un fichero en modo escritura~Ninguna de las opciones
+6~Podemos utilizarlo para leer archivos de texto en java ~Todas las opciones~BufferedReader, Scanner~FileReader
+7~Podemos utilizar este menseje para elegir una ruta para guardar un archivo~JFilechooser~JOPtionPane.ShowmessageDialog~JOPtionPane.ShowimputDialog
+8~Para encontrar un archivo en un directorio hay dos tipos de rutas ¿Cuáles son?~Relativa, absoluta~Fija, variable~Ninguna de las opciones
+9~Este tipo de ruta esta definida y no puede cambiar en el proyecto~Absoluta~Relativa~Fija
+10~Este tipo de ruta busca los ficheros en la carpeta de donde procede la ejecución del proyecto~Relativa~Variable~Fija
+11~¿Cómo declarar un Buffered reader?~BufferedReader bf=new BufferedReader("fichero");~BufferedReader bf=new BufferedReader(archivo.txt);~Ninguna de las opciones
+12~Borra el fichero indicado~delete();~exists();~renameTo();
+13~Renombra un fichero al nombre del fichero pasado como parámetro (se puede mover el fichero resultante a otra ruta, en caso de ser la misma se sobrescribirá)~renameTo();~isFile();~lastModified();
+14~Es la sintaxis de una clase File~File nombreFile = new File("/carpeta/archivo");~File v;~Ninguna de las opciones
+15~Devuelve un String con la ruta relativa~getPath();~mkdirs();~getAbsolutePath();

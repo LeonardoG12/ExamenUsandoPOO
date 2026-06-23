@@ -1,0 +1,15 @@
+1~¿Qué es la herencia?~Es un mecanismo por el cual se pueden crear nuevas clases a partir de otras extensiones~Es una herramienta con la cual se pueden corregir los errores del código~Es una función que permite crear arreglos
+2~¿Que tipo de herencias se pueden crear al extender una clase?~Herencia de operaciones y herencia en un diagrama de clases~Herencias abstracta y herencia jerárquica~Herencia de operaciones y herencia absoluta
+3~¿Cuántas propiedades tiene el polimorfismo? ~2~4~3
+4~¿Qué es una clase base?~Es una clase que va a heredar sus propiedades y funcionalidades a otras clases ~Es una clase que forma operaciones en una sola clase~Es una clase que funciona a base de herencias de otras clases
+5~¿Con cuántos miembros inicia la clase base? ~Cuatro miembros~Tres miembros~Seis miembros 
+6~¿Como se implementa una clase derivada?~Mediante la reutilización de las propiedades y funciones que se heredan de la clase base~Mediante la creación de propiedades~Mediante la utilización de funciones heredadas de una clase base
+7~¿De donde heredan los miembros las clases derivadas?~De las clases determinadas~De las clases derivadas~De las clases base
+8~¿Que tipos de métodos nos permiten crear las clases abstractas?~Métodos generales~Métodos de adaptación~Métodos polimórficos
+9~¿Cuál es la función de una interfaz?~Determinar el funcionamiento de una clase~Determina la función de la clase abstracta~Determinar el funcionamiento de un arreglo
+10~¿Cuál es una característica de la interfaz?~Las interfaces solo pueden tener visibilidad de package o public~Los métodos de la interfaz siempre son sexteticos~Estas solo funcionan si hay una clase base
+11~¿Para qué funcionan las implementaciones? ~Para procesan las entradas provenientes de las interfaces y actúan en consecuencia~Solventan las entradas y las interfaces~Procesan e implementan las funciones correctas
+12~¿Porqué son variables polimórficas?~Por que son variables que contienen objetos~Por que son variables que contienen implementaciones~Por que son variables que contienen entradas
+13~.¿En dónde se agrupan los paquetes?~En librerías~En interfaces~En clases
+14~¿Cómo se declaran los paquetes?~Usando la palabra package~Usando la palabra picture~Usando la palabra public
+15~¿Para qué funciona la palabra import?~Busca una clase determinada~Busca una clase derivada~Busca una clase base
